@@ -1,0 +1,9 @@
+{
+  "slug": "request-error-budget",
+  "title": "Request Error Budget",
+  "category": "Reliability",
+  "summary": "Calculate how many failed requests an observed traffic window can absorb at a chosen success target.",
+  "released": "2026-11-29",
+  "edition": "daily",
+  "type": "calculator"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "values": {},
+    "expect": {
+      "allow": 150,
+      "remaining": 70,
+      "success": 99.9466666667
+    }
+  },
+  {
+    "values": {
+      "total": 1000,
+      "target": 9999,
+      "errors": 1
+    },
+    "expect": {
+      "allow": 0,
+      "remaining": -1,
+      "success": 99.9
+    }
+  }
+]
