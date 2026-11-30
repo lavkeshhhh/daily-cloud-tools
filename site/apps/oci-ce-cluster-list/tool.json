@@ -1,0 +1,9 @@
+{
+  "slug": "oci-ce-cluster-list",
+  "title": "List Kubernetes Clusters",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci ce cluster list command with its documented scope and filters.",
+  "released": "2026-11-30",
+  "edition": "daily",
+  "type": "oci"
+}
