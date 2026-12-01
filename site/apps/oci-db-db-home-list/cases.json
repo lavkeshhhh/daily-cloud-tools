@@ -1,0 +1,16 @@
+[
+  {
+    "values": {
+      "--compartment-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "db",
+      "db-home",
+      "list"
+    ],
+    "required": [
+      "--compartment-id"
+    ]
+  }
+]
