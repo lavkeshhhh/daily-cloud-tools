@@ -1,0 +1,9 @@
+{
+  "slug": "oci-os-object-list",
+  "title": "List Object Storage Objects",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci os object list command with its documented scope and filters.",
+  "released": "2026-12-03",
+  "edition": "daily",
+  "type": "oci"
+}
