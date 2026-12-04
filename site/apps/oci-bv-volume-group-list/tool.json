@@ -1,0 +1,9 @@
+{
+  "slug": "oci-bv-volume-group-list",
+  "title": "List Volume Groups",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci bv volume-group list command with its documented scope and filters.",
+  "released": "2026-12-04",
+  "edition": "daily",
+  "type": "oci"
+}
