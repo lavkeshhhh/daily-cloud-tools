@@ -1,0 +1,9 @@
+{
+  "slug": "oci-artifacts-container-image-signature-list",
+  "title": "Artifact Registry container image signature list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci artifacts container image-signature list command with its documented scope and filters.",
+  "released": "2026-12-05",
+  "edition": "daily",
+  "type": "oci"
+}
