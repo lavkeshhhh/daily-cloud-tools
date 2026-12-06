@@ -1,0 +1,9 @@
+{
+  "slug": "oci-os-multipart-list",
+  "title": "Object Storage multipart list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci os multipart list command with its documented scope and filters.",
+  "released": "2026-12-06",
+  "edition": "daily",
+  "type": "oci"
+}
