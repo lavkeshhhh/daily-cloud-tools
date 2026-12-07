@@ -1,0 +1,16 @@
+[
+  {
+    "values": {
+      "--compartment-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "db",
+      "advanced-cluster-file-system",
+      "list"
+    ],
+    "required": [
+      "--compartment-id"
+    ]
+  }
+]

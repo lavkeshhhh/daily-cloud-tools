@@ -1,0 +1,9 @@
+{
+  "slug": "oci-db-advanced-cluster-file-system-list",
+  "title": "Database advanced cluster file system list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci db advanced-cluster-file-system list command with its documented scope and filters.",
+  "released": "2026-12-07",
+  "edition": "daily",
+  "type": "oci"
+}
