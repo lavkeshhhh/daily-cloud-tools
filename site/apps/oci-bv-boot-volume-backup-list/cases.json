@@ -1,0 +1,16 @@
+[
+  {
+    "values": {
+      "--compartment-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "bv",
+      "boot-volume-backup",
+      "list"
+    ],
+    "required": [
+      "--compartment-id"
+    ]
+  }
+]

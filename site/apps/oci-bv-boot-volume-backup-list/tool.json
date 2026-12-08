@@ -1,0 +1,9 @@
+{
+  "slug": "oci-bv-boot-volume-backup-list",
+  "title": "Block Volume boot volume backup list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci bv boot-volume-backup list command with its documented scope and filters.",
+  "released": "2026-12-08",
+  "edition": "daily",
+  "type": "oci"
+}
