@@ -1,0 +1,9 @@
+{
+  "slug": "oci-fs-export-set-list",
+  "title": "File Storage export set list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci fs export-set list command with its documented scope and filters.",
+  "released": "2026-12-09",
+  "edition": "daily",
+  "type": "oci"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "values": {
+      "--availability-domain": "example-value",
+      "--compartment-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "fs",
+      "export-set",
+      "list"
+    ],
+    "required": [
+      "--availability-domain",
+      "--compartment-id"
+    ]
+  }
+]
