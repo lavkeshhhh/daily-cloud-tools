@@ -1,0 +1,9 @@
+{
+  "slug": "oci-monitoring-metric-list",
+  "title": "Monitoring metric list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci monitoring metric list command with its documented scope and filters.",
+  "released": "2026-12-11",
+  "edition": "daily",
+  "type": "oci"
+}
