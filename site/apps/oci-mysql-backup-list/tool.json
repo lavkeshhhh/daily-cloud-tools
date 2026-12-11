@@ -1,0 +1,9 @@
+{
+  "slug": "oci-mysql-backup-list",
+  "title": "MySQL backup list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci mysql backup list command with its documented scope and filters.",
+  "released": "2026-12-12",
+  "edition": "daily",
+  "type": "oci"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "values": {
+      "--compartment-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "mysql",
+      "backup",
+      "list"
+    ],
+    "required": [
+      "--compartment-id"
+    ]
+  }
+]
