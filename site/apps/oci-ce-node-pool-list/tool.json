@@ -1,0 +1,9 @@
+{
+  "slug": "oci-ce-node-pool-list",
+  "title": "Kubernetes Engine node pool list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci ce node-pool list command with its documented scope and filters.",
+  "released": "2026-12-13",
+  "edition": "daily",
+  "type": "oci"
+}
