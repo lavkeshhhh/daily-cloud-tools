@@ -1,0 +1,9 @@
+{
+  "slug": "oci-streaming-admin-connect-harness-list",
+  "title": "Streaming admin connect harness list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci streaming admin connect-harness list command with its documented scope and filters.",
+  "released": "2026-12-15",
+  "edition": "daily",
+  "type": "oci"
+}

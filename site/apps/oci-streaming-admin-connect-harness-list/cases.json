@@ -1,0 +1,17 @@
+[
+  {
+    "values": {
+      "--compartment-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "streaming",
+      "admin",
+      "connect-harness",
+      "list"
+    ],
+    "required": [
+      "--compartment-id"
+    ]
+  }
+]
