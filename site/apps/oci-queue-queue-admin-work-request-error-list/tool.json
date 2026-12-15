@@ -1,0 +1,9 @@
+{
+  "slug": "oci-queue-queue-admin-work-request-error-list",
+  "title": "Queue queue admin work request error list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci queue queue-admin work-request-error list command with its documented scope and filters.",
+  "released": "2026-12-16",
+  "edition": "daily",
+  "type": "oci"
+}
