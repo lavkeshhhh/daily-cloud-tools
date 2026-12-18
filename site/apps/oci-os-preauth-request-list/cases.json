@@ -1,0 +1,16 @@
+[
+  {
+    "values": {
+      "--bucket-name": "example-value"
+    },
+    "command": [
+      "oci",
+      "os",
+      "preauth-request",
+      "list"
+    ],
+    "required": [
+      "--bucket-name"
+    ]
+  }
+]
