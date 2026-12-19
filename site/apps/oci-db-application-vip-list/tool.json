@@ -1,0 +1,9 @@
+{
+  "slug": "oci-db-application-vip-list",
+  "title": "Database application vip list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci db application-vip list command with its documented scope and filters.",
+  "released": "2026-12-19",
+  "edition": "daily",
+  "type": "oci"
+}
