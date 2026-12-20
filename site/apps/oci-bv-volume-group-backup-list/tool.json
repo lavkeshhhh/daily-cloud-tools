@@ -1,0 +1,9 @@
+{
+  "slug": "oci-bv-volume-group-backup-list",
+  "title": "Block Volume volume group backup list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci bv volume-group-backup list command with its documented scope and filters.",
+  "released": "2026-12-20",
+  "edition": "daily",
+  "type": "oci"
+}
