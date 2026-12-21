@@ -1,0 +1,9 @@
+{
+  "slug": "oci-fs-filesystem-snapshot-policy-list",
+  "title": "File Storage filesystem snapshot policy list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci fs filesystem-snapshot-policy list command with its documented scope and filters.",
+  "released": "2026-12-21",
+  "edition": "daily",
+  "type": "oci"
+}
