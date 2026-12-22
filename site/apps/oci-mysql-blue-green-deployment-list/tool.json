@@ -1,0 +1,9 @@
+{
+  "slug": "oci-mysql-blue-green-deployment-list",
+  "title": "MySQL blue green deployment list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci mysql blue-green-deployment list command with its documented scope and filters.",
+  "released": "2026-12-22",
+  "edition": "daily",
+  "type": "oci"
+}
