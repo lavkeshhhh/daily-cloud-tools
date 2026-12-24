@@ -1,0 +1,9 @@
+{
+  "slug": "oci-ce-pod-shape-list",
+  "title": "Kubernetes Engine pod shape list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci ce pod-shape list command with its documented scope and filters.",
+  "released": "2026-12-24",
+  "edition": "daily",
+  "type": "oci"
+}
