@@ -1,0 +1,9 @@
+{
+  "slug": "oci-streaming-admin-stream-pool-list",
+  "title": "Streaming admin stream pool list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci streaming admin stream-pool list command with its documented scope and filters.",
+  "released": "2026-12-25",
+  "edition": "daily",
+  "type": "oci"
+}
