@@ -1,0 +1,17 @@
+[
+  {
+    "values": {
+      "--work-request-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "queue",
+      "queue-admin",
+      "work-request-log",
+      "list"
+    ],
+    "required": [
+      "--work-request-id"
+    ]
+  }
+]

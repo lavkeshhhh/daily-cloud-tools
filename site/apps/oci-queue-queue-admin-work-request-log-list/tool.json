@@ -1,0 +1,9 @@
+{
+  "slug": "oci-queue-queue-admin-work-request-log-list",
+  "title": "Queue queue admin work request log list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci queue queue-admin work-request-log list command with its documented scope and filters.",
+  "released": "2026-12-26",
+  "edition": "daily",
+  "type": "oci"
+}
