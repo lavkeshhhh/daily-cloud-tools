@@ -1,0 +1,17 @@
+[
+  {
+    "values": {
+      "--compartment-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "artifacts",
+      "container",
+      "repository",
+      "list"
+    ],
+    "required": [
+      "--compartment-id"
+    ]
+  }
+]
