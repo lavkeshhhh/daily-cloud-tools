@@ -1,0 +1,16 @@
+[
+  {
+    "values": {
+      "--bucket-name": "example-value"
+    },
+    "command": [
+      "oci",
+      "os",
+      "retention-rule",
+      "list"
+    ],
+    "required": [
+      "--bucket-name"
+    ]
+  }
+]

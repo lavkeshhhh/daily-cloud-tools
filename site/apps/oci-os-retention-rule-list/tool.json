@@ -1,0 +1,9 @@
+{
+  "slug": "oci-os-retention-rule-list",
+  "title": "Object Storage retention rule list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci os retention-rule list command with its documented scope and filters.",
+  "released": "2026-12-28",
+  "edition": "daily",
+  "type": "oci"
+}
