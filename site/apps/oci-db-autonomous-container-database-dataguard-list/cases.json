@@ -1,0 +1,16 @@
+[
+  {
+    "values": {
+      "--autonomous-container-database-id": "example-value"
+    },
+    "command": [
+      "oci",
+      "db",
+      "autonomous-container-database-dataguard",
+      "list"
+    ],
+    "required": [
+      "--autonomous-container-database-id"
+    ]
+  }
+]

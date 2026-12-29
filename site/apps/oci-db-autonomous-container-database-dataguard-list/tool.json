@@ -1,0 +1,9 @@
+{
+  "slug": "oci-db-autonomous-container-database-dataguard-list",
+  "title": "Database autonomous container database dataguard list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci db autonomous-container-database-dataguard list command with its documented scope and filters.",
+  "released": "2026-12-29",
+  "edition": "daily",
+  "type": "oci"
+}
