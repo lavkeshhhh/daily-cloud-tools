@@ -1,0 +1,9 @@
+{
+  "slug": "oci-bv-volume-group-replica-list",
+  "title": "Block Volume volume group replica list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci bv volume-group-replica list command with its documented scope and filters.",
+  "released": "2026-12-30",
+  "edition": "daily",
+  "type": "oci"
+}
