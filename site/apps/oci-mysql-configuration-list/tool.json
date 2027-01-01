@@ -1,0 +1,9 @@
+{
+  "slug": "oci-mysql-configuration-list",
+  "title": "MySQL configuration list builder",
+  "category": "Oracle Cloud",
+  "summary": "Build the oci mysql configuration list command with its documented scope and filters.",
+  "released": "2027-01-01",
+  "edition": "daily",
+  "type": "oci"
+}
